@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FastendPointApp.AppHost/FastendPointApp.AppHost.csproj" />
+  <Project Path="FastendPointApp.ServiceDefaults/FastendPointApp.ServiceDefaults.csproj" />
+  <Project Path="FastendPointApp/FastendPointApp.csproj" />
+</Solution>

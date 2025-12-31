@@ -1,0 +1,54 @@
+@FastendPointApp_HostAddress = http://localhost:5088
+
+### Get All Video Games
+GET {{FastendPointApp_HostAddress}}/api/videogames
+Accept: application/json
+
+###
+
+### Get Video Game by ID
+GET {{FastendPointApp_HostAddress}}/api/videogames/1
+Accept: application/json
+
+###
+
+### Create Video Game
+POST {{FastendPointApp_HostAddress}}/api/videogames
+Accept: application/json
+Content-Type: application/json
+{
+  "title": "Cyberpunk 2077",
+  "genre": "Action RPG",
+  "publisher": "CD Projekt Red",
+  "releaseYear": 2020,
+  "price": 49.99
+}
+
+###
+
+### Update Video Game
+PUT {{FastendPointApp_HostAddress}}/api/videogames/1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "The Legend of Zelda: Breath of the Wild - Updated",
+  "genre": "Action-Adventure",
+  "publisher": "Nintendo",
+  "releaseYear": 2017,
+  "price": 39.99
+}
+
+###
+
+### Delete Video Game
+DELETE {{FastendPointApp_HostAddress}}/api/videogames/3
+Accept: application/json
+
+###
+
+### Get Deleted Video Game (Should return 404)
+GET {{FastendPointApp_HostAddress}}/api/videogames/3
+Accept: application/json
+
+###
